@@ -1,0 +1,84 @@
+# Rider
+.idea/
+*.sln.iml
+*.swp
+*.swo
+*~
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Visual Studio
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.VC.db
+*.VC.VC.opendb
+
+# User Secrets
+appsettings.Development.json
+secrets.json
+
+# Databases
+*.db
+*.mdf
+*.ldf
+*.backup
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# NuGet
+.nuget/
+*.nupkg
+*.snupkg
+packages/
+.packages/
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x86/
+x64/
+
+# EF Core
+*.ef
+**/Migrations/*
+!**/Migrations/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node (if using any JS tooling)
+node_modules/
+dist/
+.next/
+
+# IDE artifacts
+*.bak
+.DS_Store
+ehthumbs.db
+
+# Test coverage
+coverage/
+.coverage
+*.coveragexml
+
+# Build artifacts
+_build/
+_temp/
+
+# Deployment
+PublishProfiles/
+FxReSyncSource/
+
+# NuGet.Server
+.msbuild.log
